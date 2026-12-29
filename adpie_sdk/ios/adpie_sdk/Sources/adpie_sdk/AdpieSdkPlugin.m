@@ -1,4 +1,5 @@
 #import "AdpieSdkPlugin.h"
+#import <AdPieSDK/AdPieSDK.h>
 
 @interface AdpieSdkPlugin()<APAdViewDelegate, APInterstitialDelegate, APRewardedAdDelegate>
 

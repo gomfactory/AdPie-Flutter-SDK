@@ -1,0 +1,14 @@
+{
+  "pins" : [
+    {
+      "identity" : "adpie-ios-sdk",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/gomfactory/AdPie-iOS-SDK.git",
+      "state" : {
+        "revision" : "1b42109a5cf547a11749f0b745f506c670802677",
+        "version" : "1.8.1"
+      }
+    }
+  ],
+  "version" : 2
+}

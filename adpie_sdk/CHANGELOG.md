@@ -1,3 +1,7 @@
+## 1.2.0
+* Android SDK 1.17.4 버전 적용
+* iOS SDK 1.8.1 버전 적용
+* iOS CocoaPods 지원 제거 및 SPM 전용 구성으로 전환
 ## 1.1.1
 * Android SDK 1.16.2 버전 적용
 * iOS SDK 1.6.15 버전 적용
